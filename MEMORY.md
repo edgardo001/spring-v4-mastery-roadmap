@@ -71,10 +71,10 @@ Cada módulo (01..61) debe producir la MISMA experiencia de aprendizaje. Checkli
 
 ## Entorno Local del Desarrollador
 - **JDK 21 portable:** carpeta local `jdk-21.0.11+10/` en la raíz del roadmap (Temurin 21.0.11 LTS). El desarrollador mantiene Java 17 como JDK del sistema.
-- **Ruta relativa (desde raiz del roadmap) del `java`/`javac`:**
-  - `./jdk-21.0.11+10\bin\java.exe`
-  - `./jdk-21.0.11+10\bin\javac.exe`
-- **`export JAVA_HOME=...` en Git Bash NO propaga a subprocesos** (verificado 2026-07-10). Preferir invocar `java`/`javac` con ruta absoluta, o usar PowerShell con `$env:JAVA_HOME`.
+- **Ruta relativa (desde la raíz del roadmap) del `java`/`javac`:**
+  - `./jdk-21.0.11+10/bin/java.exe`
+  - `./jdk-21.0.11+10/bin/javac.exe`
+- **`export JAVA_HOME=...` en Git Bash NO propaga a subprocesos** (verificado 2026-07-10). Preferir invocar `java`/`javac` con la ruta relativa al roadmap, o usar PowerShell con `$env:JAVA_HOME`.
 - **`.gitignore` creado en raíz** con `jdk-21.0.11+10/` excluida (patrón `jdk-*/`), + reglas Maven/Gradle/IDE/Node/Docker.
 
 ## Toolchain Portable en la Raíz del Roadmap
